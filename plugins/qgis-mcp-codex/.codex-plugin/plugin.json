@@ -1,0 +1,33 @@
+{
+  "name": "qgis-mcp-codex",
+  "version": "0.1.0",
+  "description": "Use QGIS Desktop from Codex through the QGIS MCP socket bridge.",
+  "author": {
+    "name": "QGIS MCP contributors",
+    "email": "qgis-mcp@example.com",
+    "url": "https://github.com/jjsantos01/qgis_mcp"
+  },
+  "homepage": "https://github.com/jjsantos01/qgis_mcp",
+  "repository": "https://github.com/jjsantos01/qgis_mcp",
+  "license": "MIT",
+  "keywords": ["qgis", "gis", "mcp", "spatial-analysis", "codex"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "QGIS MCP Codex",
+    "shortDescription": "Control QGIS Desktop from Codex.",
+    "longDescription": "Connects Codex to QGIS Desktop through the bundled QGIS MCP Codex plugin and localhost socket bridge on port 9877. Includes GIS pre-flight guidance for CRS, geometry, schema, extent, and null checks before spatial operations.",
+    "developerName": "QGIS MCP contributors",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/jjsantos01/qgis_mcp",
+    "privacyPolicyURL": "https://github.com/jjsantos01/qgis_mcp",
+    "termsOfServiceURL": "https://github.com/jjsantos01/qgis_mcp",
+    "defaultPrompt": [
+      "Check my QGIS MCP connection.",
+      "Load a layer into QGIS.",
+      "Run a safe GIS pre-flight check."
+    ],
+    "brandColor": "#589632"
+  }
+}

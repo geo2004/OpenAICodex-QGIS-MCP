@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qgis": {
+      "command": "python",
+      "args": ["./scripts/launch_qgis_mcp.py"]
+    }
+  }
+}
+

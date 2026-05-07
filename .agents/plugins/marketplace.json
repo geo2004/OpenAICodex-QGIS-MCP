@@ -1,0 +1,21 @@
+{
+  "name": "qgis-mcp-local",
+  "interface": {
+    "displayName": "Local QGIS MCP"
+  },
+  "plugins": [
+    {
+      "name": "qgis-mcp-codex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/qgis-mcp-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
+

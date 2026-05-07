@@ -1,0 +1,19 @@
+[general]
+name=QGIS MCP Codex
+description=Codex-compatible socket server for QGIS Desktop on localhost:9877
+version=0.1.0
+qgisMinimumVersion=3.0
+author=QGIS MCP contributors
+email=qgis-mcp@example.com
+category=Plugins
+tags=codex,mcp,qgis,gis,automation
+homepage=https://github.com/jjsantos01/qgis_mcp
+repository=https://github.com/jjsantos01/qgis_mcp
+tracker=https://github.com/jjsantos01/qgis_mcp/issues
+experimental=True
+deprecated=False
+server=False
+hasProcessingProvider=False
+
+[about]
+about=This plugin starts a dedicated Codex-compatible QGIS MCP socket server on localhost:9877. It is separate from the Claude-compatible QGIS MCP plugin on localhost:9876.
