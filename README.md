@@ -68,28 +68,56 @@ Manual install:
 
 ZIP install:
 
+1. Open PowerShell in the repository root, the folder that contains this `README.md`.
+2. Run:
+
 ```powershell
 .\scripts\package_qgis_plugin.ps1
 ```
 
-Then in QGIS, open `Plugins > Manage and Install Plugins > Install from ZIP` and select:
+3. This creates:
 
 ```text
 dist\qgis_mcp_codex_plugin.zip
 ```
 
+4. In QGIS, open `Plugins > Manage and Install Plugins > Install from ZIP`.
+5. Select the generated ZIP file:
+
+   ```text
+   <repo-root>\dist\qgis_mcp_codex_plugin.zip
+   ```
+
+6. Click `Install Plugin`, restart QGIS if needed, then enable `QGIS MCP Codex`.
+
 ## Codex Desktop Setup
 
-Add this local plugin marketplace to your Codex config:
+Edit your Codex Desktop config file. On Windows, the usual path is:
+
+```text
+C:\Users\<your-user>\.codex\config.toml
+```
+
+For example, on a machine where the Windows user is `User`, the path is:
+
+```text
+C:\Users\User\.codex\config.toml
+```
+
+If your Codex config lives somewhere else, edit that `config.toml` instead.
+
+Add this local plugin marketplace configuration:
 
 ```toml
 [marketplaces.qgis-mcp-local]
 source_type = "local"
-source = 'C:\Users\User\Documents\qgis_mcp\qgis_mcp_codex'
+source = 'C:\path\to\OpenAICodex-QGIS-MCP'
 
 [plugins."qgis-mcp-codex@qgis-mcp-local"]
 enabled = true
 ```
+
+Replace `C:\path\to\OpenAICodex-QGIS-MCP` with the absolute path to this repository.
 
 Restart Codex Desktop after editing the config.
 
