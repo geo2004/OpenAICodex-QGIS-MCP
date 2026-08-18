@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/geo2004-openaicodex-qgis-mcp-badge.png)](https://mseep.ai/app/geo2004-openaicodex-qgis-mcp)
+
 # OpenAI Codex QGIS MCP
 
 OpenAI Codex QGIS MCP connects Codex Desktop to QGIS Desktop through the Model Context Protocol (MCP). It bundles both sides needed for Codex:
